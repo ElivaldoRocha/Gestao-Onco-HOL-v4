@@ -137,8 +137,8 @@ Para executar este projeto localmente, certifique-se de ter o Python 3.10+ insta
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/ElivaldoRocha/gestao-onco-v3.git
-cd gestao-onco-v3
+git clone https://github.com/ElivaldoRocha/Gestao-Onco-HOL-v4.git
+cd gestao-onco-v4
 
 # 2. Crie e ative um ambiente virtual (recomendado)
 python -m venv .venv
