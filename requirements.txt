@@ -1,0 +1,21 @@
+# Gestão Onco-HOL v3.0 - Dependências
+# =====================================
+
+# Framework Web
+streamlit>=1.28.0
+
+# Manipulação de Dados
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualização
+plotly>=5.18.0
+
+# Leitura de Excel
+openpyxl>=3.1.0
+
+# Geração de PDF
+fpdf2>=2.7.0
+
+# Machine Learning (para previsões)
+scikit-learn>=1.3.0
